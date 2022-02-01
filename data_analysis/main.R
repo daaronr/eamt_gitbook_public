@@ -5,7 +5,10 @@
 # Load packages ####
 #Note: I am mainly using renv for package management here
 library(pacman)
-p_load(dplyr, knitr, bettertrace, here, install = TRUE)
+p_load(dplyr, knitr, here, bookdown, install = TRUE)
+p_load(readxl)
+p_load(stringr)
+p_load(kableExtra)
 
 p_load(devtools)
 
